@@ -1,0 +1,26 @@
+# Hand-added objects. Merged LAST by the pipeline and validated strictly: a bad entry stops the build.
+# Add an object only after checking it (e.g. from pipeline/reports/dr4_new_candidates.md or
+# census_diff.md) and only with a citation.
+#
+# Required: name, kind (star | low-mass star | brown dwarf | white dwarf), ra, dec (deg, ICRS),
+#           epoch (Julian year of ra/dec), plx, plx_err (mas), citation (bibcode, DOI or arXiv ID),
+#           added (YYYY-MM-DD).
+# Optional: system (an existing census system name, e.g. "alf Cen"), common_name, sptype, sptype_ref,
+#           pmra, pmdec (mas/yr), rv (km/s), V, G, BP, RP, J (mag), gj, hip, hd, gaia_dr3, gaia_dr4,
+#           class_uncertain (true/false), note.
+#
+# Example (commented out; not a real discovery):
+# - name: WISE J000000.00+000000.0
+#   kind: brown dwarf
+#   sptype: T8
+#   ra: 0.0
+#   dec: 0.0
+#   epoch: 2017.5
+#   plx: 105.2
+#   plx_err: 1.3
+#   pmra: 512.0
+#   pmdec: -230.0
+#   citation: 2027ApJ...000L...1X
+#   added: 2027-01-15
+#   note: Parallax from ...
+[]

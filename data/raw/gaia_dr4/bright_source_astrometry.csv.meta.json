@@ -1,0 +1,10 @@
+{
+  "source": "gaiadr4",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT * FROM gaiadr4.bright_source_astrometry",
+  "retrieved": "2026-12-11T01:23:34+00:00",
+  "rows": 49,
+  "bytes": 27298,
+  "sha256": "7867037e95fe1ec2b894b168157cfc3289479927f2aedd6776662d3e19def956",
+  "note": null
+}

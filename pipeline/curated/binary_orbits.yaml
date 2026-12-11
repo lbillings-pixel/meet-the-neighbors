@@ -1,0 +1,27 @@
+# Binary-star orbits taken from a paper, where the Sixth Orbit Catalog (ORB6) has none or one that fails the
+# pipeline's checks (pipeline/binaries.py runs the same Kepler and position checks on these). Values are copied
+# from the cited table, never from memory.
+#
+# system / a / b: page ids; a is the primary side (several ids = their mass-weighted barycenter), b the secondary.
+# a_au: semi-major axis in au (converted to arcsec with the primary's parallax); P in years; T0 is the Julian year
+# of periastron; i, node (Omega) and omega in degrees, in the visual-binary convention of the paper.
+
+- system: alpha-centauri
+  label: "alf Cen AB,C (Proxima)"
+  a: [rigil-kentaurus, toliman]
+  b: proxima-centauri
+  a_au: 8700        # Table 3: 8.7 (+0.7 -0.4) kau
+  P: 547000         # Table 3: 547 (+66 -40) ka
+  e: 0.50           # Table 3: 0.50 (+0.08 -0.09)
+  i: 107.6          # Table 3: 107.6 (+1.8 -2.0) deg
+  node: 126         # Table 3: 126 +/- 5 deg
+  omega: 72.3       # Table 3: 72.3 (+8.7 -6.6) deg
+  T0: 285016        # Table 3: +283 (+59 -41) ka "relative to present"; present taken as 2016 (the paper's
+                    # astrometry epoch is not stated there; the 50 ka uncertainty dwarfs the choice)
+  grade: null
+  ref: {text: "Kervella, Thévenin & Lovis 2017", bibcode: "2017A&A...598L...7K"}
+  note: >-
+    From Kervella, Thévenin & Lovis (2017), Table 3. The Sixth Orbit Catalog lists this orbit with a semi-major
+    axis of 188.62 arcminutes, which with its 547,000-year period would need about 11 solar masses (Kepler's
+    third law); the paper's 8.7 thousand au needs about 2, as the three stars have.
+  as_of: 2026-12-11

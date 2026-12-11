@@ -1,0 +1,10 @@
+{
+  "source": "gaiadr4",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT n.dr3_source_id, n.source_id AS dr4_source_id, n.angular_distance, n.magnitude_difference, n.proper_motion_propagation, n.probable_match, g.source_id, g.ra, g.dec, g.ref_epoch, g.parallax, g.parallax_error, g.tentative_parallax_bias, g.pmra, g.pmra_error, g.pmdec, g.pmdec_error, g.radial_velocity, g.radial_velocity_error, g.phot_g_mean_mag, g.phot_bp_mean_mag, g.phot_rp_mean_mag, g.bp_rp, g.ruwe, g.unreliable_astrometry, g.astrometry_origin FROM gaiadr4.dr3_neighbourhood AS n LEFT JOIN gaiadr4.gaia_source AS g ON g.source_id = n.source_id WHERE n.dr3_source_id IN (...)",
+  "retrieved": "2026-12-11T07:18:01+00:00",
+  "rows": 2500,
+  "bytes": 834180,
+  "sha256": "2908fc6a8a7592c827fc4e0ee0cfe80d53fbd54024db66c1021ac1fa6c892732",
+  "note": "2259 (E)DR3 ids from the 10-20 pc layer, in 10 slices of 250"
+}

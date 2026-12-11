@@ -1,0 +1,10 @@
+{
+  "source": "gaiadr4",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT * FROM gaiadr4.nearest_stars_dynamics",
+  "retrieved": "2026-12-11T01:22:59+00:00",
+  "rows": 1077,
+  "bytes": 1487556,
+  "sha256": "3c2286433c34750f81d3a3ca538e2e434db023aa328f900b589952b2cdf6e728",
+  "note": null
+}

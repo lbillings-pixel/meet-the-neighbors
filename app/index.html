@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Lee Billings">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet the Neighbors</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<!-- Meet the Neighbors. Made by Lee Billings. Code: MIT License. Text and design: CC BY 4.0.
+     Catalog data keep their providers' terms. Gaia and Hipparcos data are distributed by ESA under
+     CC BY-NC 3.0 IGO, so this page and its data as a whole are for non-commercial reuse, with credit.
+     Full credits: "Sources, method & how to cite" in the page. -->
+<meta name="claude:search" content="An interactive 3D map of the known stars, white dwarfs, brown dwarfs and planets out to 20 parsecs (65 light-years) from the Sun: the inner 10 parsecs checked against two censuses, the 10–20 parsec layer from one. Orbit, zoom and search the neighborhood, open any system for its distance, components, planets and data sources, or take a short guided tour. Dark star-atlas look, like a 3D star chart or planetarium of the solar neighborhood.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Spectral:ital,wght@0,400;0,600;1,400&amp;display=swap">
+<!--STYLE-->
+<script type="importmap">
+{"imports": {"three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js"}}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <h1>Meet the Neighbors</h1>
+    <p class="sub">The known universe, out to 20 parsecs</p>
+  </div>
+  <form class="search" role="search" id="search-form" autocomplete="off">
+    <label class="vh" for="q">Search stars, systems and planets</label>
+    <input id="q" type="search" placeholder="Search: Sirius, GJ 581, Luhman 16…" spellcheck="false" aria-controls="results" aria-expanded="false" aria-autocomplete="list">
+    <ul id="results" class="results" role="listbox" hidden></ul>
+  </form>
+  <nav class="tools" aria-label="Views">
+    <button type="button" data-panel="tour" id="btn-tour">Tour</button>
+    <button type="button" data-panel="census" id="btn-census">Census</button>
+    <button type="button" data-panel="filters" id="btn-filters">Filters</button>
+    <button type="button" data-panel="time" id="btn-time">Time</button>
+    <div class="seg" role="group" aria-label="Distance unit">
+      <button type="button" id="u-ly" aria-pressed="true">ly</button><button type="button" id="u-pc" aria-pressed="false">pc</button>
+    </div>
+  </nav>
+  <button type="button" id="theme" class="theme" aria-label="Switch to light mode" title="Light mode"><svg class="i-sun" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 1.8v2.6M10 15.6v2.6M1.8 10h2.6M15.6 10h2.6M4.2 4.2l1.8 1.8M14 14l1.8 1.8M4.2 15.8 6 14M14 6l1.8-1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="i-moon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M15.8 12.6A6.6 6.6 0 0 1 7.4 4.2a6.6 6.6 0 1 0 8.4 8.4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
+</header>
+
+<main id="stage">
+  <div id="loading" class="loading" role="status">Loading the 3D map…</div>
+  <canvas id="sky" tabindex="0" role="img" aria-label="3D map of the Sun's neighbors out to 20 parsecs: the inner 10 parsecs, and a 10–20 parsec layer that the Out to 20 pc button turns on. Drag to orbit, scroll or pinch to zoom, arrow keys to orbit, plus and minus to zoom. Click a star to open it."></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div class="hint" id="hint">Drag to orbit · scroll or pinch to zoom · right-drag or two fingers to pan · click a star</div>
+  <div class="mapbtns" id="mapbtns">
+    <button type="button" class="reset" id="reset" title="Back to the overview (0)">Overview</button><button type="button" class="reset" id="layer20" aria-pressed="false" title="Show the 10–20 pc layer (one census: Kirkpatrick et al. 2024)" hidden>Out to 20 pc</button>
+  </div>
+  <div id="timechip" class="timechip" hidden><button type="button" class="link" id="timechip-label" aria-label="Open the time controls">now</button><button type="button" id="timechip-now">Back to now</button></div>
+  <div id="skyui" class="skyui" hidden>
+    <button type="button" class="reset" id="sky-back">Back to the map</button>
+    <div id="skycard" class="skycard" aria-live="polite"></div>
+  </div>
+
+  <div id="orrery" class="orrery" hidden>
+    <canvas id="orr-canvas" aria-label="The Orrery: the system's stars and planets, drawn flat; the details are in the card"></canvas>
+    <button type="button" class="reset" id="orr-back">Back to the map</button>
+    <section id="orr-card" class="orr-card" aria-label="Orrery details"></section>
+  </div>
+
+  <aside id="legend" class="legend">
+    <button type="button" class="legend-toggle" id="legend-toggle" aria-expanded="true">Key</button>
+    <div class="legend-body" id="legend-body"></div>
+  </aside>
+
+  <section id="panel" class="panel" hidden aria-live="polite">
+    <button type="button" class="close" id="panel-close" aria-label="Close panel">×</button>
+    <div id="panel-body"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span id="asof">Data as of …</span>
+  <span class="credit">Made by Lee Billings</span>
+  <button type="button" class="link" data-panel="about" id="btn-about">Sources, method &amp; how to cite</button>
+</footer>
+<noscript><p class="noscript">This map needs JavaScript and WebGL.</p></noscript>
+<!--DATA-->
+<!--SCRIPT-->
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "source": "kirkpatrick2024",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/data/Contributed/20pcCensus/Kirkpatrick2024_20pcCensus_Table4_Parameters_Astrometry_References.csv",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:11+00:00",
+  "rows": 42,
+  "bytes": 3432,
+  "sha256": "cced0b21f57502bfaf77b171abd5416871035b5180744d41d12ee9678179df77",
+  "note": null
+}

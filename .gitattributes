@@ -1,0 +1,4 @@
+# Keep text files LF in the repo and on checkout.
+* text=auto eol=lf
+# Catalogue snapshots must stay byte-identical: their sha256 is recorded in .meta.json.
+data/raw/** -text

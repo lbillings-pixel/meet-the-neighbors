@@ -1,0 +1,10 @@
+{
+  "source": "kirkpatrick2024",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/data/Contributed/20pcCensus/Kirkpatrick2024_20pcCensus_Table4_Parameters.csv",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:10+00:00",
+  "rows": 4406,
+  "bytes": 2364015,
+  "sha256": "376b2ad0a681f230043deece0f7e85d3325c0ef2da80a712d7f74361a185941f",
+  "note": null
+}

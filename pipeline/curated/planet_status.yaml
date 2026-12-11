@@ -1,0 +1,216 @@
+# Curated planet statuses: everything that is NOT simply "in the NASA Exoplanet Archive's
+# confirmed table (pscomppars)". The pipeline merges these after the archive.
+#
+# status:   confirmed | candidate | disputed
+#   candidate = proposed in the literature or a catalog, not confirmed, no strong counter-evidence
+#   disputed  = published counter-evidence, refutation, or flagged controversial
+# host:     a census object, by Reylé name (obj_name), GJ, HIP or HD identifier
+# name:     planet designation shown in the app
+# note:     one line, shown in the system card
+# refs:     bibcodes / arXiv IDs / DOIs (at least one)
+# as_of:    date this status was last checked against the literature
+# override: true if this entry replaces the archive's status for a planet the archive lists
+#
+# To change a status: edit the entry, update as_of, re-run `uv run python -m pipeline.refresh --offline`.
+
+- name: Proxima Cen c
+  host: Proxima Cen
+  status: disputed
+  note: >-
+    Proposed from radial velocities (Damasso et al. 2020); later radial-velocity work has not
+    confirmed it, and Gaia DR4 shows only a tentative astrometric signal (Gaia Collaboration,
+    Kervella et al. 2026). The NASA Exoplanet Archive does not count it as confirmed.
+  refs: [2020SciA....6.7467D, "arXiv:2612.03619"]
+  as_of: 2026-12-10
+
+- name: α Centauri A "S1"
+  host: alf Cen A
+  status: candidate
+  note: >-
+    A single JWST/MIRI detection (August 2024) of a possible giant planet in α Cen A's habitable
+    zone; not recovered in February or April 2025, which about half of the stable orbits allow.
+    A planned August 2026 re-observation had no published result as of this date.
+  refs: ["doi:10.3847/2041-8213/adf53f", "doi:10.3847/2041-8213/adf53e"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: Barnard's Star b (2018 claim)
+  host: Barnard's Star
+  status: disputed
+  note: >-
+    A 233-day super-Earth reported in 2018 was later explained as stellar activity at a one-year
+    alias. Not the same as today's confirmed Barnard b (2024).
+  refs: [2018Natur.563..365R, 2021AJ....162...61L]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: HD 26965 b
+  host: GJ 166 A
+  status: disputed
+  note: >-
+    Proposed in 2018 (o² Eridani, "Vulcan"); NEID observations show the signal is stellar activity.
+  refs: [2018MNRAS.480.2411M, "doi:10.3847/1538-3881/ad34d5"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: tau Cet e
+  host: tau Cet
+  status: candidate
+  note: >-
+    One of four low-amplitude signals proposed in 2017; not in the archive's confirmed table.
+    Its siblings f, g and h are flagged controversial by the archive.
+  refs: [2017AJ....154..135F]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: LTT 1445 A d
+  host: BD-17 588 A
+  status: candidate
+  note: Radial-velocity candidate listed by the 10 pc census; not in the archive's confirmed table.
+  refs: ["arXiv:2210.09713"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 411 d
+  host: HD 95735
+  status: candidate
+  note: Radial-velocity candidate; not in the archive's confirmed table.
+  refs: [2022AJ....163..218H]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: HD 20794 c
+  host: HD 20794
+  status: candidate
+  note: >-
+    Proposed in 2011; not part of the archive's current solution for this system (b, d, f; e is
+    flagged controversial).
+  refs: [2011A&A...534A..58P]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 22 B companion
+  host: GJ 22 B
+  status: candidate
+  note: A possible astrometric companion near the brown-dwarf/planet mass boundary.
+  refs: [2008A&A...478..187D]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 176 c
+  host: GJ 176
+  status: disputed
+  note: Listed as unconfirmed by the 10 pc census.
+  refs: [2021A&A...650A.201R]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 273 d
+  host: GJ 273
+  status: disputed
+  note: Listed as unconfirmed by the 10 pc census.
+  refs: [2020A&A...641A..23P]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 273 e
+  host: GJ 273
+  status: disputed
+  note: Listed as unconfirmed by the 10 pc census.
+  refs: [2020A&A...641A..23P]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: Wolf 359 b
+  host: Wolf 359
+  status: disputed
+  note: Proposed in 2019; listed as unconfirmed by the 10 pc census.
+  refs: ["arXiv:1906.04644"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: Wolf 359 c
+  host: Wolf 359
+  status: disputed
+  note: Proposed in 2019; listed as unconfirmed by the 10 pc census.
+  refs: ["arXiv:1906.04644"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 667 C d
+  host: GJ 667 C
+  status: disputed
+  note: One of several proposed planets whose reality is debated (e, f, g are flagged by the archive too).
+  refs: [2013A&A...556A.126A, 2016MNRAS.463.1592C]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 581 d
+  host: GJ 581
+  status: disputed
+  note: Listed as controversial by the 10 pc census; not in the archive's confirmed table.
+  refs: [2021A&A...650A.201R]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 581 f
+  host: GJ 581
+  status: disputed
+  note: Listed as controversial by the 10 pc census; not in the archive's confirmed table.
+  refs: [2021A&A...650A.201R]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 581 g
+  host: GJ 581
+  status: disputed
+  note: Listed as controversial by the 10 pc census; not in the archive's confirmed table.
+  refs: [2021A&A...650A.201R]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: HD 219134 e
+  host: HD 219134
+  status: disputed
+  note: Listed as unconfirmed by the 10 pc census; not in the archive's confirmed table.
+  refs: [2016ApJ...821...74J, 2015ApJ...814...12V]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 1151 b
+  host: GJ 1151
+  status: disputed
+  note: >-
+    Reported in 2021 but not detected by an independent radial-velocity study the same year.
+    (GJ 1151 c, found in 2023, is in the archive's confirmed table.)
+  refs: [2021ApJ...919L...9M, 2021A&A...649L..12P]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: Fomalhaut b
+  host: alf PsA A
+  status: disputed
+  note: The directly imaged "planet" Fomalhaut b is refuted (noted by the 10 pc census).
+  refs: [2021A&A...650A.201R]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: L 88-59 (Gaia DR3 candidate)
+  host: L 88-59
+  status: disputed
+  note: >-
+    An astrometric candidate from Gaia DR3; Gaia DR4's exoplanet-candidate table marks the same
+    source SPURIOUS.
+  refs: ["Gaia DR3 (2022)", "Gaia DR4 gaia_exoplanet_candidates, Gaia-ASOI-00008"]
+  as_of: 2026-12-10
+  orbit_known: false
+
+- name: GJ 832 c
+  host: GJ 832
+  status: disputed
+  note: >-
+    Proposed from radial velocities (Wittenmyer et al. 2014). A later analysis of the star's activity
+    (Gorrini et al. 2022) prefers a model without it, "negating the existence of planet c": the
+    35-day signal is close to the star's 37.5-day rotation.
+  refs: [2014ApJ...791..114W, 2022A&A...664A..64G]
+  as_of: 2026-12-11

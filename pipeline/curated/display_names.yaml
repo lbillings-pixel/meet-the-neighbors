@@ -1,0 +1,77 @@
+# Display names for systems whose census system name is not the name people know them by.
+# Names only: no scientific values live here. `reyle_system` is the census system_name.
+# Aliases are added to search. Keep this short; the census names are used everywhere else.
+- reyle_system: G 272-61
+  name: Luyten 726-8
+  aliases: [UV Ceti, BL Ceti, GJ 65]
+- reyle_system: Wolf 359
+  name: Wolf 359
+  aliases: [CN Leonis, GJ 406]
+- reyle_system: V1216 Sgr
+  name: Ross 154
+  aliases: [V1216 Sagittarii, GJ 729]
+- reyle_system: HH And
+  name: Ross 248
+  aliases: [HH Andromedae, GJ 905]
+- reyle_system: FI Vir
+  name: Ross 128
+  aliases: [FI Virginis, GJ 447]
+- reyle_system: eps Eri
+  name: ε Eridani
+  aliases: [Ran, GJ 144]
+- reyle_system: HD 217987
+  name: Lacaille 9352
+  aliases: [GJ 887]
+- reyle_system: AX Mic
+  name: Lacaille 8760
+  aliases: [AX Microscopii, GJ 825]
+- reyle_system: BD+59 1915
+  name: Struve 2398
+  aliases: [GJ 725]
+- reyle_system: IRAS 00156+4344
+  name: Groombridge 34
+  aliases: [GJ 15, GX Andromedae, GQ Andromedae]
+- reyle_system: HD 239960
+  name: Krüger 60
+  aliases: [Kruger 60, GJ 860, DO Cephei]
+- reyle_system: HD 42581
+  name: GJ 229
+  aliases: [HD 42581]
+- reyle_system: omi02 Eri
+  name: 40 Eridani
+  aliases: [ο² Eridani, omicron2 Eridani, Keid, GJ 166]
+- reyle_system: Ross 614
+  name: Ross 614
+  aliases: [V577 Monocerotis, GJ 234]
+- reyle_system: Wolf 424
+  name: Wolf 424
+  aliases: [FL Virginis, GJ 473]
+- reyle_system: EZ Aqr
+  name: EZ Aquarii
+  aliases: [GJ 866, L 789-6]
+- reyle_system: V2306 Oph
+  name: Wolf 1061
+  aliases: [GJ 628]
+- reyle_system: HD 95735
+  name: Lalande 21185
+  aliases: [GJ 411]
+- reyle_system: G 175-34
+  name: Stein 2051
+  aliases: [GJ 169.1]
+- reyle_system: GJ 570
+  name: GJ 570
+  aliases: [KX Librae]
+- reyle_system: BD+44 2051
+  name: BD+44 2051
+  aliases: [GJ 412, WX Ursae Majoris]
+- reyle_system: Wolf 28
+  name: van Maanen's Star
+  aliases: [GJ 35, Wolf 28]
+- reyle_system: alf Cen
+  name: α Centauri
+  aliases: [Alpha Centauri, Rigil Kentaurus, Toliman, Proxima Centauri, GJ 559, GJ 551]
+  objects:
+    Proxima Cen: Proxima Centauri
+- reyle_system: WISEA J085510.74-071442.5
+  name: WISE 0855−0714
+  aliases: [WISE 0855, WISEA J085510.74-071442.5, WISE J085510.83-071442.5]

@@ -1,0 +1,10 @@
+{
+  "source": "d3-celestial",
+  "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/constellations.lines.json",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:44+00:00",
+  "rows": null,
+  "bytes": 27136,
+  "sha256": "294f66bef5d5cf50b1e17f16d2efa1d97a15131612c68dd935adef6e7373e13c",
+  "note": "pinned commit 7e720a3de062059d4c5400a379146a601d9010e0; BSD-3-Clause, see LICENSE.txt"
+}

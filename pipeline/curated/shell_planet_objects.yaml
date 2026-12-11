@@ -1,0 +1,42 @@
+# Directly imaged planets of the 10-20 pc layer that Kirkpatrick et al. (2024) also list as members of
+# the system. Both stay on the page (the archive counts a planet, the census an object; planets are not
+# drawn on the map), and each says it is the same object as the other.
+#
+# planet:   the NASA Exoplanet Archive's pl_name
+# object:   the census's name for the member (its DefaultName)
+# evidence: why they are the same object, from the two catalogs' own data
+# as_of:    date checked
+#
+# pipeline/reports/shell_planets.md lists every imaged planet whose system has another substellar
+# member not covered here: check those and add them.
+
+- planet: Ross 458 c
+  object: ULAS J130041.74+122114.7
+  evidence: >-
+    The census gives this T8 member the identifier "Ross 458C" (its Ross column); the archive's
+    host is Ross 458 and the planet was found by imaging (Burgasser et al. 2010).
+  as_of: 2026-12-11
+
+- planet: GJ 504 b
+  object: e Vir Ab
+  evidence: >-
+    The census's note for this member reads "A late-T/early-Y companion from Kuzuhara2013"; the
+    archive's discovery reference for GJ 504 b (host GJ 504 = e Vir, HD 115383) is Kuzuhara et
+    al. 2013.
+  as_of: 2026-12-11
+
+- planet: HN Peg b
+  object: HN Peg B
+  evidence: >-
+    The census lists HN Peg B (T3, double-star designation LUH 4B) as the only substellar member
+    beside HN Peg A (HD 206860), the archive's host; the archive's planet was found by imaging
+    (Luhman et al. 2007).
+  as_of: 2026-12-11
+
+- planet: WD 0806-661 b
+  object: L 97-3 B
+  evidence: >-
+    The census lists L 97-3 B (estimated Y1, double-star designation LUH 5B) as the only member
+    beside the white dwarf L 97-3 A, the archive's host WD 0806-661; the archive's planet was
+    found by imaging (Luhman et al. 2011).
+  as_of: 2026-12-11

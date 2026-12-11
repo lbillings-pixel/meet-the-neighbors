@@ -1,0 +1,17 @@
+# Explicit, cited replacements for census astrometry. Used only where a better published value
+# exists and the reason is written down; every override is listed in pipeline/reports/dr4_changes.md
+# (section "Curated overrides"). Objects Gaia DR4 does not cover keep their census values unless
+# listed here.
+#
+# match: Reylé object name(s)
+# plx, plx_err in mas; ref = bibcode; reason = one line.
+
+- match: [alf Cen A, alf Cen B]
+  plx: 750.81
+  plx_err: 0.38
+  ref: 2021AJ....162...14A
+  via: "Kirkpatrick et al. 2024 (2024ApJS..271...55K), which adopts this value"
+  reason: >-
+    The census uses 743 ± 1.3 mas (Pourbaix & Boffin 2016); Akeson et al. (2021) fit the AB orbit
+    with ~3x smaller error. Value is for the AB barycenter.
+  as_of: 2026-12-10

@@ -1,0 +1,10 @@
+{
+  "source": "gaia_archive_hipparcos",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT hip, vmag, b_v, e_b_v, ra, de, plx, e_plx FROM public.hipparcos WHERE vmag > 7.0 AND plx > 0 AND (plx + 3*e_plx >= 95 OR vmag + 5*LOG10(1 - 0.01*(plx + 3*e_plx)) <= 6.6)",
+  "retrieved": "2026-12-11T01:22:28+00:00",
+  "rows": 1004,
+  "bytes": 58470,
+  "sha256": "3a8b72da114171d2026fed9e812ce82a9a573fd87836de9547bd9d52578211a3",
+  "note": null
+}

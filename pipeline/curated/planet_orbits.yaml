@@ -1,0 +1,128 @@
+# Orbits for candidate and disputed planets that the NASA Exoplanet Archive does not list (so our archive
+# snapshots carry no orbit for them), read from the cited papers' own tables. Every value was
+# checked against the paper's text (arXiv HTML or the journal page) on the date in as_of.
+#
+# name:    the planet's name as the page shows it (from planet_status.yaml or the 10 pc census)
+# ref:     the paper and the table the values come from, and a link to it
+# period:  [days, +err, -err]   a: [au, +err, -err]   mass: [minimum mass in Earth masses, +err, -err]
+#          errors are 1-sigma (or mean ± standard deviation); where a paper gives only wider
+#          intervals the errors are left out and the note says what the paper gives
+# ecc:     eccentricity; ecc_err: [+err, -err]; leave ecc out where the paper fit a circular orbit
+#          ecc_fixed: true where the fit held it at a value (shown as an assumption, not a measurement)
+# ranges_in_note: true where the paper's intervals are in the note instead of the errors
+# sep:     for a candidate seen once, with no orbit: its projected separation in au (a dotted circle)
+# note:    shown with the orbit in the Orrery's details
+#
+# Only planets with no orbit from the archive may be listed here; the pipeline stops otherwise.
+
+- name: tau Cet e
+  ref: {text: "Feng et al. 2017, Table 5", url: "https://arxiv.org/abs/1708.02051"}
+  period: [162.87, null, null]
+  a: [0.538, null, null]
+  ecc: 0.18
+  mass: [3.93, null, null]
+  ranges_in_note: true
+  note: >-
+    The paper gives 1%–99% posterior ranges rather than standard errors: period 162.41–163.95 days,
+    semi-major axis 0.532–0.544 au, eccentricity 0.04–0.36, minimum mass 3.29–4.76 M⊕.
+  as_of: 2026-12-11
+
+- name: LTT 1445 A d
+  ref: {text: "Lavie et al. 2023, Table 2 (circular fit)", url: "https://arxiv.org/abs/2210.09713"}
+  period: [24.30, 0.03, -0.08]
+  a: [0.09, 0.02, -0.02]
+  mass: [2.72, 0.75, -0.75]
+  note: >-
+    From the paper's circular-orbit fit; its eccentric fit gives an eccentricity of 0.26 (+0.14/−0.13).
+    The authors call the detection moderately significant and ask for more observations.
+  as_of: 2026-12-11
+
+- name: GJ 411 d
+  ref: {text: "Hurt et al. 2022, Table 3", url: "https://arxiv.org/abs/2107.09087"}
+  period: [215.7, 1.2, -1.2]
+  a: [0.5142, 0.0043, -0.0041]
+  ecc: 0.18
+  ecc_err: [0.22, -0.13]
+  mass: [3.89, 0.82, -0.85]
+  note: >-
+    The paper calls this 215-day signal "the candidate" (not "d") and cautions that the uncertainties
+    on its eccentricity and amplitude may be under-reported.
+  as_of: 2026-12-11
+
+- name: HD 20794 c
+  ref: {text: "Pepe et al. 2011, Table 4", url: "https://arxiv.org/abs/1108.3447"}
+  period: [40.114, 0.053, -0.053]
+  a: [0.2036, 0.0034, -0.0034]
+  ecc: 0.0
+  ecc_fixed: true
+  mass: [2.4, 0.4, -0.4]
+  note: >-
+    The fit fixed every eccentricity at zero, so the circle is an assumption. The authors "remain
+    cautious about this third candidate".
+  as_of: 2026-12-11
+
+- name: GJ 9066 b
+  ref: {text: "Feng et al. 2020, Table 2", url: "https://arxiv.org/abs/2008.07998"}
+  period: [241.883, 1.808, -1.808]
+  a: [0.403, 0.018, -0.018]
+  ecc: 0.18
+  ecc_err: [0.12, -0.12]
+  mass: [30.9, 6.4, -6.4]
+  note: Mean ± standard deviation of the paper's posterior.
+  as_of: 2026-12-11
+
+- name: HD 102365 A b
+  ref: {text: "Tinney et al. 2011, Table 3 (eccentric fit)", url: "https://doi.org/10.1088/0004-637X/727/2/103"}
+  period: [122.1, 0.3, -0.3]
+  a: [0.46, 0.04, -0.04]
+  ecc: 0.34
+  ecc_err: [0.14, -0.14]
+  mass: [16.0, 2.6, -2.6]
+  note: >-
+    The paper's circular fit (period 122.2 days) fits nearly as well, and the authors find the
+    eccentricity consistent with zero.
+  as_of: 2026-12-11
+
+- name: GJ 832 c
+  ref: {text: "Wittenmyer et al. 2014, Table 8", url: "https://arxiv.org/abs/1406.5587"}
+  period: [35.68, 0.03, -0.03]
+  a: [0.163, 0.006, -0.006]
+  ecc: 0.18
+  ecc_err: [0.13, -0.13]
+  mass: [5.40, 0.95, -0.95]
+  note: From the paper's least-squares fit (±1σ).
+  as_of: 2026-12-11
+
+- name: α Centauri A "S1"
+  ref: {text: "Beichman et al. 2025", url: "https://arxiv.org/abs/2508.03814"}
+  sep: 2.0
+  note: >-
+    Seen once, 1.5″ (about 2 au) from α Cen A in August 2024, and not recovered in 2025. Its orbit is
+    unknown: the paper finds families of stable orbits with periods of 2–3 years, eccentricities near
+    0.4 and orbits strongly tilted to α Cen A and B's, and estimates a mass of 90–150 M⊕ from its
+    brightness.
+  as_of: 2026-12-11
+
+- name: GJ 22 B companion
+  ref: {text: "Docobo et al. 2008, Sect. 5", url: "https://doi.org/10.1051/0004-6361:20078594"}
+  period: [5478.75, null, null]   # 15 years
+  a: [3.43, null, null]           # 0.35″ at the paper's parallax of 0.102″
+  ecc: 0.0
+  ecc_fixed: true
+  note: >-
+    A model, not a detection: an unseen body of 0.015 M☉ (16 Jupiter masses) on a circular 15-year
+    orbit 0.35″ from GJ 22 B (3.4 au at the paper's parallax of 0.102″) would explain a weak wobble
+    in B's motion. The paper gives no uncertainties and says more data are needed to verify it.
+  as_of: 2026-12-11
+
+- name: Proxima Cen c
+  ref: {text: "Damasso et al. 2020, Table 1", url: "https://doi.org/10.1126/sciadv.aax7467"}
+  period: [1900, 96, -82]
+  a: [1.48, 0.08, -0.08]
+  ecc: 0.0
+  ecc_fixed: true
+  mass: [5.8, 1.9, -1.9]
+  note: >-
+    From the paper's circular-orbit fit; an eccentric fit could not constrain the eccentricity
+    (below 0.58 at 68.3% confidence).
+  as_of: 2026-12-11

@@ -1,0 +1,10 @@
+{
+  "source": "gaiadr4",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "per-target CONTAINS cone r=6.0\" at J2017.5",
+  "retrieved": "2026-12-11T01:32:26+00:00",
+  "rows": 120,
+  "bytes": 32590,
+  "sha256": "b30516b30ac04d02847c40f4747dc42e5a296eec5e89ad8b5a0be0570cc87177",
+  "note": "132 targets; failed: []"
+}

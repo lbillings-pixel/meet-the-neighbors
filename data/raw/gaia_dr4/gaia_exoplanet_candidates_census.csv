@@ -1,0 +1,14 @@
+source_id,gaia_candidate_id,gaia_confirmed_id,known_system,origin,solution_type,comments
+2627117287488522240,Gaia-ASOI-08211,,GJ849,KnownOrbit,Orbital,
+5140693571158739840,Gaia-ASOI-08077,,,ExoProba,OrbitalAlternativeJerk,
+4683897617110115200,Gaia-ASOI-07705,,,LowmassProba,OrbitalAlternative,
+4698424845771339520,Gaia-ASOI-00008,,,Gaia DR3,DR3 OrbitalTargetedSearch,SPURIOUS
+76868614540049408,Gaia-ASOI-01514,,GJ9066,ExoProba,Orbital,
+685103912857072640,Gaia-ASOI-06577,,,ExoProba,OrbitalAlternative,
+6412595290592307840,Gaia-ASOI-08182,,epsIndA,ExoProba,OrbitalAlternativeAcceleration,
+2603090003484152064,Gaia-ASOI-00073,,GJ876,ExoProba;Gaia DR3,DR3 OrbitalTargetedSearchValidated;Orbital,
+1187851653286799488,Gaia-ASOI-07819,,,LowmassProba,OrbitalAlternativeAcceleration,
+3200303384927512960,Gaia-ASOI-03635,,,ExoProba,Orbital,
+2349916559152267008,Gaia-ASOI-06653,,,ExoProba,OrbitalAlternative,
+2552928187080872832,Gaia-ASOI-07932,,,ExoProba,OrbitalAlternativeJerk,
+470826482637310848,Gaia-ASOI-01310,,,ExoProba,OrbitalPoorlyConstrained,

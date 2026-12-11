@@ -1,0 +1,10 @@
+{
+  "source": "usno_orb6",
+  "url": "http://www.astro.gsu.edu/wds/orb6/wdsref.txt",
+  "query": null,
+  "retrieved": "2026-12-11T17:46:48+00:00",
+  "rows": null,
+  "bytes": 3487554,
+  "sha256": "3546a1c1a688dc6a68de2901c133abbed062eebd17a48cecd10670af3113c85d",
+  "note": "catalog update: Thu Oct 29 05:41:08 AM EDT 2026"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "reyle2023",
+  "url": "https://dc.zah.uni-heidelberg.de/tap/sync",
+  "query": "SELECT * FROM tenpc.main",
+  "retrieved": "2026-12-11T01:22:10+00:00",
+  "rows": 562,
+  "bytes": 194574,
+  "sha256": "52a05bec3d898b5eca0e744cde885762de481532f0738619a5c6a6cedfe50778",
+  "note": null
+}

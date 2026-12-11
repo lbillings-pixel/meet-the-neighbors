@@ -1,0 +1,10 @@
+{
+  "source": "nasa_exoplanet_archive",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT pl_name, hostname, pl_letter, sy_dist, sy_plx, sy_snum, sy_pnum, pl_controv_flag, discoverymethod, disc_year, disc_refname, disc_pubdate, pl_orbper, pl_orbpererr1, pl_orbpererr2, pl_orbper_reflink, pl_orbsmax, pl_orbsmaxerr1, pl_orbsmaxerr2, pl_orbsmax_reflink, pl_orbeccen, pl_orbeccenerr1, pl_orbeccenerr2, pl_orbeccenlim, pl_orbeccen_reflink, pl_orbincl, pl_orbinclerr1, pl_orbinclerr2, pl_orbincl_reflink, pl_orblper, pl_orblpererr1, pl_orblpererr2, pl_orblperlim, pl_orblper_reflink, tran_flag, pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmassprov, pl_bmasse_reflink, pl_rade, pl_radeerr1, pl_radeerr2, pl_rade_reflink, pl_eqt, pl_insol, st_teff, st_teff_reflink, st_lum, st_lum_reflink, st_mass, st_rad, gaia_dr3_id, hip_name, hd_name, tic_id, ra, dec FROM pscomppars WHERE sy_dist <= 10.6 ORDER BY sy_dist, pl_name",
+  "retrieved": "2026-12-11T17:10:34+00:00",
+  "rows": 132,
+  "bytes": 212237,
+  "sha256": "1e7a3a9967f031bcde58edf2213e043b1e221dec16a3eb0db6071476d30009ce",
+  "note": null
+}

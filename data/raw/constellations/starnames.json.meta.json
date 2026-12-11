@@ -1,0 +1,10 @@
+{
+  "source": "d3-celestial",
+  "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/starnames.json",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:45+00:00",
+  "rows": null,
+  "bytes": 680627,
+  "sha256": "19c84bc885f8a97c3b8e1f6a380084c575a9758dedfe35256e911a823ec3a695",
+  "note": "pinned commit 7e720a3de062059d4c5400a379146a601d9010e0; BSD-3-Clause, see LICENSE.txt"
+}

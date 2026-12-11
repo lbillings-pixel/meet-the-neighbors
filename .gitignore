@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Full-sky DR4 scan slices are large (~100 MB); only the filtered summary is committed.
+data/raw/gaia_dr4_scan/slices/
+tests/e2e/out/
+.env
+.env.*
+!.env.example
+*.key
+data/raw/gaia_dr4_scan/plx95_all.csv
+data/raw/gaia_dr4_scan/plx95_all.csv.meta.json
+data/raw/gaia_dr4_scan/tier_b.csv
+# the stress build's output page (rebuilt by tests/stress/build_stress.py)
+tests/stress/out/
+# raw snapshots whose providers state no license (fetch: python -m pipeline.stage_fetch --not-redistributed)
+data/raw/exoplanets/pscomppars_21pc.csv
+data/raw/exoplanets/pscomppars_near.csv
+data/raw/mamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt
+data/raw/orb6/orb6ephem.txt
+data/raw/orb6/orb6orbits.sql
+data/raw/orb6/wdsref.txt

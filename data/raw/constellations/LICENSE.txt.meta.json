@@ -1,0 +1,10 @@
+{
+  "source": "d3-celestial",
+  "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/LICENSE",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:45+00:00",
+  "rows": null,
+  "bytes": 1480,
+  "sha256": "a8c79239001ad4bea243d1796b85084e1fc39309c5c5a663930a1b46320254c6",
+  "note": "pinned commit 7e720a3de062059d4c5400a379146a601d9010e0; BSD-3-Clause, see LICENSE.txt"
+}

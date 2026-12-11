@@ -1,0 +1,10 @@
+{
+  "source": "gaia_archive_hipparcos",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT hip, ra, dec, plx, e_plx, b_v, e_b_v, hp_mag FROM public.hipparcos_newreduction WHERE plx >= 8",
+  "retrieved": "2026-12-11T01:22:44+00:00",
+  "rows": 31773,
+  "bytes": 2306443,
+  "sha256": "d2c059ca22b0ae84107dd4c937c424eeb9339f3ef87c08438f43998c3708cf5d",
+  "note": null
+}

@@ -1,0 +1,10 @@
+{
+  "source": "kirkpatrick2024",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/data/Contributed/20pcCensus/Kirkpatrick2024_20pcCensus_Table4_Parameters_SpectralTypes_References.csv",
+  "query": null,
+  "retrieved": "2026-12-11T01:22:11+00:00",
+  "rows": 258,
+  "bytes": 20058,
+  "sha256": "d9847073871266aee50e47d744bd7e878bd5cd196f8f81f1651d0ccc7aa27cbf",
+  "note": null
+}

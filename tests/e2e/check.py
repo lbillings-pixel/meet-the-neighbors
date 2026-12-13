@@ -756,6 +756,21 @@ def main() -> int:
         problems += [f"reduced-motion: {e}" for e in errs]
         ctx.close()
 
+        # a 240 Hz display (one virtual clock for frame times and performance.now): a frame's step is under the
+        # 0.1 kyr that setTime rounds to, and Play must still advance (it stood still at 144 Hz and up before 1.4.1)
+        ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+        ctx.add_init_script("""(() => { const raf = window.requestAnimationFrame.bind(window), real = performance.now.bind(performance); let v = null;
+            performance.now = () => v ?? real();
+            window.requestAnimationFrame = cb => raf(() => { v = (v ?? real()) + 1000 / 240; cb(v); }); })()""")
+        page = ctx.new_page(); errs = []; watch(page, errs, requests)
+        page.goto(url, wait_until="networkidle"); ready(page)
+        page.click("#btn-time"); page.wait_for_timeout(400)
+        page.click("#t-play"); page.wait_for_timeout(1500); page.click("#t-play")
+        if not page.evaluate("__mtn.state.t > 0.5"):
+            problems.append(f"240 Hz: Play did not advance time (t = {page.evaluate('__mtn.state.t')})")
+        problems += [f"240 Hz: {e}" for e in errs]
+        ctx.close()
+
         # inside a sandboxed iframe (scripts only; no same-origin, no popups, storage throws)
         ctx = browser.new_context(viewport={"width": 760, "height": 900})
         page = ctx.new_page(); errs = []; watch(page, errs, requests)

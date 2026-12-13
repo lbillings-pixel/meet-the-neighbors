@@ -1,6 +1,6 @@
 [project]
 name = "meet-the-neighbors"
-version = "1.4.0"
+version = "1.4.1"
 description = "Offline data pipeline and single-file web app: the known stars, brown dwarfs and planets out to 20 parsecs of the Sun."
 authors = [{ name = "Lee Billings" }]
 license = "MIT"

@@ -122,7 +122,7 @@ wheels = [
 
 [[package]]
 name = "meet-the-neighbors"
-version = "1.4.0"
+version = "1.4.1"
 source = { virtual = "." }
 dependencies = [
     { name = "astropy" },

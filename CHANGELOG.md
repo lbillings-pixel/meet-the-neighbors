@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.1 (2026-12-13)
+
+### Fixed
+- Play under Time stood still on displays refreshing at 144 Hz or more, and crept at 120 Hz:
+  each frame's step was rounded to the nearest 100 years before it was added, and at those rates
+  a step is under 50 years. At 75–100 Hz the same rounding made playback run up to 1.7 times too
+  fast. Play now keeps its own unrounded clock and advances 6,000 years a second at any refresh
+  rate. The slider was not affected. The browser check now plays time on a simulated 240 Hz display.
+
 ## 1.4.0 (2026-12-11)
 
 ### Added

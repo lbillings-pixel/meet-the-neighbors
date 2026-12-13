@@ -2055,7 +2055,8 @@ $('#layer20').addEventListener('click', () => setLayer20(!state.filters.shell20)
 // ---- 45-time.js ----
 // ---------- positions over time: slider, play, readout, closest approaches ----------
 const chip = $('#timechip');
-let playing = false, lastPlay = 0;
+let playing = false, lastPlay = 0, playClock = 0;   // playClock: unrounded time while playing, since setTime rounds to 0.1 kyr
+                                                     // and one frame's step at 120 Hz or more is under 0.05 kyr
 const PLAY_RATE = 6;   // thousand years per second
 
 function setTime(tk, opts = {}) {
@@ -2130,14 +2131,15 @@ function stepTime(now) {
   if (!playing) return false;
   const dt = Math.min(0.1, (now - lastPlay) / 1000);
   lastPlay = now;
-  const t = state.t + dt * PLAY_RATE;
+  playClock += dt * PLAY_RATE;
+  const t = playClock;
   if (t >= WINDOW_KYR) { setTime(WINDOW_KYR, { follow: true }); stopPlay(); return true; }
   setTime(t, { follow: true });
   return true;
 }
 function startPlay() {
   if (state.t >= WINDOW_KYR) setTime(-WINDOW_KYR);
-  playing = true; lastPlay = performance.now();
+  playing = true; lastPlay = performance.now(); playClock = state.t;
   updateTimeUI(); requestRender();
 }
 function stopPlay() { playing = false; tween = null; updateTimeUI(); }
